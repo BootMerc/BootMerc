@@ -1,4 +1,4 @@
-# 👋 Hello I'm Ziad Mohamed Shaker
+# 👋 Hello I'm Ziad 
 
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ziad-shaker-147a68326/)
