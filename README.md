@@ -10,7 +10,6 @@ im a data scientist and currently working on Audify which is an open source Musi
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=BootMerc&theme=merko&hide_border=true&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=BootMerc&theme=merko&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=BootMerc&theme=merko&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=BootMerc&theme=radical&no-frame=true&no-bg=false&margin-w=4)
