@@ -1,6 +1,6 @@
  <div align="center">
 
-# Ziad Shaker
+# Ziad
 
 ### AI Engineer | Machine Learning & Data Science
 
