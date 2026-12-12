@@ -43,6 +43,15 @@ Contributing to Audify, an open-source Android music player. Worked on improving
 
 [View Repository](https://github.com/sachit1751-art/Audify)
 
+### J-R-A-D
+**Data Collection · Automation · Dashboard Development**
+
+A job discovery dashboard designed to collect and organize job opportunities through automated data workflows and a searchable interface.
+
+`Python` `FastAPI` `Streamlit` `Telegram Bot API`
+
+[View Repository](https://github.com/BootMerc/J-R-A-D)
+
 ### Songbook
 **AI Integration · Full-Stack Development**
 
@@ -53,15 +62,6 @@ A song pronunciation application designed to help users follow and understand so
 [View Repository](https://github.com/BootMerc/song-pronunciation-app)
 
 
-### J-R-A-D
-**Data Collection · Automation · Dashboard Development**
-
-A job discovery dashboard designed to collect and organize job opportunities through automated data workflows and a searchable interface.
-
-`Python` `FastAPI` `Streamlit` `Telegram Bot API`
-
-[View Repository](https://github.com/BootMerc/J-R-A-D)
-
 ### VitalSense
 **Embedded AI · Edge Machine Learning · IoT**
 
@@ -69,7 +69,7 @@ A compact, offline AI finger oximeter developed as a graduation project. It comb
 
 `ESP32-S3` `TensorFlow Lite` `Python` `Embedded Systems` `Flutter` `BLE`
 
-[Explore my repositories](https://github.com/BootMerc?tab=repositories)
+[View Repository](https://github.com/BootMerc/AI-finger-Oximeter)
 
 ---
 
