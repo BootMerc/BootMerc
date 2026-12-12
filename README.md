@@ -52,14 +52,6 @@ A song pronunciation application designed to help users follow and understand so
 
 [View Repository](https://github.com/BootMerc/song-pronunciation-app)
 
-### SemCheck
-**Natural Language Processing · Machine Learning**
-
-A plagiarism detection application using Sentence-BERT embeddings and machine learning techniques to compare documents and identify textual similarity.
-
-`Python` `Sentence-BERT` `Scikit-learn` `NLP` `Streamlit`
-
-[Explore my repositories](https://github.com/BootMerc?tab=repositories)
 
 ### J-R-A-D
 **Data Collection · Automation · Dashboard Development**
