@@ -166,8 +166,3 @@ I'm open to connecting with people working in AI, machine learning, data science
 
 ---
 
-<div align="center">
-
-*Building, learning, and improving — one project at a time.*
-
-</div>
