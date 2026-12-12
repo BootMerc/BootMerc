@@ -129,8 +129,8 @@ A compact, offline AI finger oximeter developed as a graduation project. It comb
 
 <div align="center">
 
-<a href="https://github.com/BootMerc/McCarthy-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=McCarthy-AI&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" alt="McCarthy AI repository" />
+<a href="https://github.com/sachit1751-art/Audify">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sachit1751-art&repo=Audify&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" alt="Audify repository" />
 </a>
 <a href="https://github.com/BootMerc/J-R-A-D">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=J-R-A-D&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=94A3B8&icon_color=38BDF8" alt="J-R-A-D repository" />
