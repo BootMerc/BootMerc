@@ -33,14 +33,6 @@ I enjoy working on projects that combine practical engineering with experimentat
 
 A selection of projects covering applied AI, machine learning, backend systems, and open-source development.
 
-### McCarthy AI
-**AI Engineering · Backend Development**
-
-A structured AI engineering project focused on building a maintainable backend, with an emphasis on software quality, testing, and production-oriented engineering practices.
-
-`Python` `FastAPI` `Docker` `Testing` `API Design`
-
-[View Repository](https://github.com/BootMerc/McCarthy-AI)
 
 ### Audify
 **Open Source · Android · Audio Visualization**
