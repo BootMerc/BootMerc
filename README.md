@@ -1,4 +1,8 @@
- <div align="center">
+<div align="center">
+  <img src="assets/tt.gif" width="100%" alt="Animated profile banner" />
+</div>
+
+<div align="center">
 
 # My name is Ziad Shaker
 
