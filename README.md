@@ -1,6 +1,6 @@
  <div align="center">
 
-# Ziad
+# My name is Ziad Shaker
 
 ### AI Engineer | Machine Learning & Data Science
 
@@ -150,19 +150,6 @@ A compact, offline AI finger oximeter developed as a graduation project. It comb
 
 </div>
 
----
-
-## Contact
-
-I'm open to connecting with people working in AI, machine learning, data science, and software engineering.
-
-<div align="center">
-
-**Email:** [ziadshaker56@gmail.com](mailto:ziadshaker56@gmail.com)
-
-**GitHub:** [@BootMerc](https://github.com/BootMerc)
-
-</div>
 
 ---
 
