@@ -86,19 +86,19 @@ I choose tools based on the problem, not because a badge looks good on a profile
 
 **AI & MACHINE LEARNING**
 <br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" alt="TensorFlow, PyTorch and OpenCV"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn" alt="TensorFlow, PyTorch, OpenCV and Scikit-learn"/>
 
 <br/><br/>
 
 **APPLICATION ENGINEERING**
 <br/>
-<img src="https://skillicons.dev/icons?i=fastapi,react,flutter,html,css" alt="FastAPI, React, Flutter, HTML and CSS"/>
+<img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,flutter,kotlin,tailwind,html,css" alt="FastAPI, React, Node.js, Flutter, Kotlin, Tailwind CSS, HTML and CSS"/>
 
 <br/><br/>
 
 **DATA & INFRASTRUCTURE**
 <br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,linux,docker,git,github,githubactions" alt="PostgreSQL, MySQL, MongoDB, SQLite, Linux, Docker, Git, GitHub and GitHub Actions"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase,cloudflare,docker,git,github,githubactions" alt="PostgreSQL, MySQL, MongoDB, SQLite, Firebase, Cloudflare, Docker, Git, GitHub and GitHub Actions"/>
 
 <br/><br/>
 
@@ -106,7 +106,7 @@ I choose tools based on the problem, not because a badge looks good on a profile
 <br/>
 <img src="https://skillicons.dev/icons?i=vscode,androidstudio" alt="Visual Studio Code and Android Studio"/>
 
-</div>mg.shields.io/badge/Linux-0F172A?style=flat&logo=linux&logoColor=FCC624)
+</div>
 
 ---
 
