@@ -13,7 +13,7 @@ Building practical AI systems, machine learning applications, and software that 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=520&lines=Machine+Learning+%26+Deep+Learning;AI+Application+Development;Data+Science+%26+Analytics;Turning+ideas+into+working+systems)](https://git.io/typing-svg)
 
 <a href="mailto:ziadshaker56@gmail.com"><img src="https://img.shields.io/badge/Email-F87171?style=for-the-badge&logo=gmail&logoColor=1A0B0D" alt="Email"/></a>
-<a href="https://github.com/BootMerc"><img src="https://img.shields.io/badge/GitHub-1A0B0D?style=for-the-badge&logo=github&logoColor=FCA5A5" alt="GitHub"/></a>
+<a href="https://discord.com" title="Discord: 3m5v"><img src="https://img.shields.io/badge/Discord-3m5v-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: 3m5v"/></a>
 <img src="https://komarev.com/ghpvc/?username=BootMerc&style=for-the-badge&color=7F1D1D&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
