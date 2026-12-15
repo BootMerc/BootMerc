@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/tt.jpg" width="100%" height="40%" alt="Animated profile banner" />
+  <img src="assets/tt2.jpg" width="100%" height="40%" alt="Animated profile banner" />
 </div>
 
 <div align="center">
