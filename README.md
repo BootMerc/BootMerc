@@ -82,21 +82,17 @@ I choose tools based on the problem, not because a badge looks good on a profile
 <img src="https://skillicons.dev/icons?i=python,cpp,js,dart&amp;perline=4" alt="Python, C++, JavaScript and Dart" />
 <br/><sub>Python &nbsp;·&nbsp; C++ &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Dart</sub>
 
-
 <p><strong>AI & MACHINE LEARNING</strong></p>
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&amp;perline=4" alt="TensorFlow, PyTorch, OpenCV and Scikit-learn" />
 <br/><sub>TensorFlow &nbsp;·&nbsp; PyTorch &nbsp;·&nbsp; OpenCV &nbsp;·&nbsp; Scikit-learn</sub>
-
 
 <p><strong>APPLICATION ENGINEERING</strong></p>
 <img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,flutter,kotlin,tailwind,html,css&amp;perline=8" alt="FastAPI, React, Node.js, Flutter, Kotlin, Tailwind CSS, HTML and CSS" />
 <br/><sub>FastAPI &nbsp;·&nbsp; React &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; Kotlin &nbsp;·&nbsp; Tailwind CSS &nbsp;·&nbsp; HTML &nbsp;·&nbsp; CSS</sub>
 
-
 <p><strong>DATA & INFRASTRUCTURE</strong></p>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase,cloudflare,docker,git,github,githubactions&amp;perline=10" alt="PostgreSQL, MySQL, MongoDB, SQLite, Firebase, Cloudflare, Docker, Git, GitHub and GitHub Actions" />
 <br/><sub>PostgreSQL &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; MongoDB &nbsp;·&nbsp; SQLite &nbsp;·&nbsp; Firebase &nbsp;·&nbsp; Cloudflare &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; GitHub Actions</sub>
-
 
 <p><strong>DEVELOPMENT WORKBENCH</strong></p>
 <img src="https://skillicons.dev/icons?i=vscode,androidstudio&amp;perline=2" alt="Visual Studio Code and Android Studio" />
