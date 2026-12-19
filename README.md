@@ -79,66 +79,34 @@ I choose tools based on the problem, not because a badge looks good on a profile
 <div align="center">
 
 <p><strong>LANGUAGES</strong></p>
-<table align="center" border="0">
-<tr>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="28" height="28" alt="Python" /><br/><sub>Python</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="28" height="28" alt="C++" /><br/><sub>C++</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="28" height="28" alt="JavaScript" /><br/><sub>JavaScript</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=dart&amp;theme=dark" width="28" height="28" alt="Dart" /><br/><sub>Dart</sub></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,dart" alt="Python, C++, JavaScript, Dart" />
+<br/><sub>Python &nbsp;·&nbsp; C++ &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Dart</sub>
+
 
 <p><strong>AI & MACHINE LEARNING</strong></p>
-<table align="center" border="0">
-<tr>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=tensorflow&amp;theme=dark" width="28" height="28" alt="TensorFlow" /><br/><sub>TensorFlow</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=pytorch&amp;theme=dark" width="28" height="28" alt="PyTorch" /><br/><sub>PyTorch</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=opencv&amp;theme=dark" width="28" height="28" alt="OpenCV" /><br/><sub>OpenCV</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=sklearn&amp;theme=dark" width="28" height="28" alt="Scikit-learn" /><br/><sub>Scikit-learn</sub></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn" alt="TensorFlow, PyTorch, OpenCV, Scikit-learn" />
+<br/><sub>TensorFlow &nbsp;·&nbsp; PyTorch &nbsp;·&nbsp; OpenCV &nbsp;·&nbsp; Scikit-learn</sub>
+
 
 <p><strong>APPLICATION ENGINEERING</strong></p>
-<table align="center" border="0">
-<tr>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="28" height="28" alt="FastAPI" /><br/><sub>FastAPI</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="28" height="28" alt="React" /><br/><sub>React</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" width="28" height="28" alt="Node.js" /><br/><sub>Node.js</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="28" height="28" alt="Flutter" /><br/><sub>Flutter</sub></td>
-</tr>
-<tr>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=kotlin&amp;theme=dark" width="28" height="28" alt="Kotlin" /><br/><sub>Kotlin</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" width="28" height="28" alt="Tailwind CSS" /><br/><sub>Tailwind CSS</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" width="28" height="28" alt="HTML" /><br/><sub>HTML</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=css&amp;theme=dark" width="28" height="28" alt="CSS" /><br/><sub>CSS</sub></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,flutter" alt="FastAPI, React, Node.js, Flutter" />
+<br/><sub>FastAPI &nbsp;·&nbsp; React &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Flutter</sub>
+
+<img src="https://skillicons.dev/icons?i=kotlin,tailwind,html,css" alt="Kotlin, Tailwind CSS, HTML, CSS" />
+<br/><sub>Kotlin &nbsp;·&nbsp; Tailwind CSS &nbsp;·&nbsp; HTML &nbsp;·&nbsp; CSS</sub>
+
 
 <p><strong>DATA & INFRASTRUCTURE</strong></p>
-<table align="center" border="0">
-<tr>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="28" height="28" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="28" height="28" alt="MySQL" /><br/><sub>MySQL</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" width="28" height="28" alt="MongoDB" /><br/><sub>MongoDB</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="28" height="28" alt="SQLite" /><br/><sub>SQLite</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=firebase&amp;theme=dark" width="28" height="28" alt="Firebase" /><br/><sub>Firebase</sub></td>
-</tr>
-<tr>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=cloudflare&amp;theme=dark" width="28" height="28" alt="Cloudflare" /><br/><sub>Cloudflare</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=docker&amp;theme=dark" width="28" height="28" alt="Docker" /><br/><sub>Docker</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="28" height="28" alt="Git" /><br/><sub>Git</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="28" height="28" alt="GitHub" /><br/><sub>GitHub</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=githubactions&amp;theme=dark" width="28" height="28" alt="GitHub Actions" /><br/><sub>GitHub Actions</sub></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,firebase" alt="PostgreSQL, MySQL, MongoDB, SQLite, Firebase" />
+<br/><sub>PostgreSQL &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; MongoDB &nbsp;·&nbsp; SQLite &nbsp;·&nbsp; Firebase</sub>
+
+<img src="https://skillicons.dev/icons?i=cloudflare,docker,git,github,githubactions" alt="Cloudflare, Docker, Git, GitHub, GitHub Actions" />
+<br/><sub>Cloudflare &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Git &nbsp;·&nbsp; GitHub &nbsp;·&nbsp; GitHub Actions</sub>
+
 
 <p><strong>DEVELOPMENT WORKBENCH</strong></p>
-<table align="center" border="0">
-<tr>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=dark" width="28" height="28" alt="VS Code" /><br/><sub>VS Code</sub></td>
-<td align="center" width="92"><img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark" width="28" height="28" alt="Android Studio" /><br/><sub>Android Studio</sub></td>
-</tr>
-</table>
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio" alt="VS Code, Android Studio" />
+<br/><sub>VS Code &nbsp;·&nbsp; Android Studio</sub>
 
 </div>
 ---
