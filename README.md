@@ -105,9 +105,15 @@ I choose tools based on the problem, not because a badge looks good on a profile
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BootMerc&show_icons=true&hide_border=true&bg_color=00000000&title_color=F87171&icon_color=F87171&text_color=FCA5A5&ring_color=F87171" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=BootMerc&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=F87171&icon_color=F87171&text_color=FCA5A5&ring_color=F87171&cache_seconds=21600" alt="GitHub statistics including all-time commits" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=BootMerc&hide_border=true&background=00000000&ring=F87171&fire=F87171&currStreakLabel=F87171&sideLabels=FCA5A5&dates=9F6268" alt="GitHub contribution streak" />
+<img height="165" src="https://streak-stats.demolab.com/?user=BootMerc&hide_border=true&background=00000000&ring=F87171&fire=F87171&currStreakLabel=F87171&sideLabels=FCA5A5&dates=9F6268" alt="GitHub contribution streak" />
+
+</div>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BootMerc&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&cache_seconds=21600" alt="Most-used programming languages across public repositories" />
 
 </div>
 
@@ -116,11 +122,26 @@ I choose tools based on the problem, not because a badge looks good on a profile
 <div align="center">
 
 <a href="https://github.com/sachit1751-art/Audify">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sachit1751-art&repo=Audify&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171" alt="Audify repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sachit1751-art&repo=Audify&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="Audify repository" />
 </a>
 <a href="https://github.com/BootMerc/J-R-A-D">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=J-R-A-D&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171" alt="J-R-A-D repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=J-R-A-D&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="J-R-A-D repository" />
 </a>
+
+<br/>
+
+<a href="https://github.com/BootMerc/song-pronunciation-app">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=song-pronunciation-app&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="Songbook repository" />
+</a>
+<a href="https://github.com/BootMerc/AI-finger-Oximeter">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=AI-finger-Oximeter&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="VitalSense repository" />
+</a>
+
+<p>
+  <a href="https://github.com/sachit1751-art/Audify">
+    <img src="https://img.shields.io/github/stars/sachit1751-art/Audify?style=flat&logo=github&label=Audify%20stars&color=F87171" alt="Live Audify star count" />
+  </a>
+</p>
 
 </div>
 
@@ -135,7 +156,6 @@ I choose tools based on the problem, not because a badge looks good on a profile
 </picture>
 
 </div>
-
 
 ---
 
