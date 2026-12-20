@@ -122,19 +122,19 @@ I choose tools based on the problem, not because a badge looks good on a profile
 <div align="center">
 
 <a href="https://github.com/sachit1751-art/Audify">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sachit1751-art&repo=Audify&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="Audify repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sachit1751-art&repo=Audify&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="Audify repository" />
 </a>
 <a href="https://github.com/BootMerc/J-R-A-D">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=J-R-A-D&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="J-R-A-D repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=J-R-A-D&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="J-R-A-D repository" />
 </a>
 
 <br/>
 
 <a href="https://github.com/BootMerc/song-pronunciation-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=song-pronunciation-app&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="Songbook repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=song-pronunciation-app&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="Lyrica (Songbook) repository" />
 </a>
 <a href="https://github.com/BootMerc/AI-finger-Oximeter">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=AI-finger-Oximeter&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="VitalSense repository" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=AI-finger-Oximeter&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="VitalSense repository" />
 </a>
 
 
