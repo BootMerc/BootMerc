@@ -137,11 +137,6 @@ I choose tools based on the problem, not because a badge looks good on a profile
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=BootMerc&repo=AI-finger-Oximeter&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600" alt="VitalSense repository" />
 </a>
 
-<p>
-  <a href="https://github.com/sachit1751-art/Audify">
-    <img src="https://img.shields.io/github/stars/sachit1751-art/Audify?style=flat&logo=github&label=Audify%20stars&color=F87171" alt="Live Audify star count" />
-  </a>
-</p>
 
 </div>
 
