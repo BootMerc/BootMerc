@@ -105,15 +105,15 @@ I choose tools based on the problem, not because a badge looks good on a profile
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BootMerc&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=F87171&icon_color=F87171&text_color=FCA5A5&ring_color=F87171&cache_seconds=21600" alt="GitHub statistics including all-time commits" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=BootMerc&show_icons=true&hide_border=true&bg_color=00000000&title_color=F87171&icon_color=F87171&text_color=FCA5A5&ring_color=F87171&cache_seconds=86400" alt="GitHub statistics including all-time commits" />
 
-<img height="165" src="https://streak-stats.demolab.com/?user=BootMerc&hide_border=true&background=00000000&ring=F87171&fire=F87171&currStreakLabel=F87171&sideLabels=FCA5A5&dates=9F6268" alt="GitHub contribution streak" />
+<img height="165" src="https://streak-stats.demolab.com/?user=BootMerc&hide_border=true&background=00000000&ring=FF3030&fire=FF4D4D&currStreakNum=FF3030&sideNums=FF3030&currStreakLabel=FF3030&sideLabels=FF6B6B&dates=FF9B9B&stroke=7F1D1D" alt="GitHub contribution streak" />
 
 </div>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BootMerc&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&cache_seconds=21600" alt="Most-used programming languages across public repositories" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BootMerc&theme=github_dark" alt="GitHub profile contribution summary" />
 
 </div>
 
