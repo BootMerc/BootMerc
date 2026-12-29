@@ -22,7 +22,7 @@ Building practical AI systems, machine learning applications, and software that 
 
 ## 01 / About
 
-I'm a Computer Science graduate interested in building intelligent software through machine learning, data science, and backend engineering.
+Lead Developer @Audify, interested in building intelligent software through machine learning, data science, and backend engineering.
 
 My work spans the full development process: exploring and preparing data, developing and evaluating models, building APIs, and integrating AI capabilities into usable applications.
 
