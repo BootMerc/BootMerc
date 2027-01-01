@@ -47,14 +47,14 @@ Contributing to Audify, an open-source Android music player. Worked on improving
 
 [View Repository](https://github.com/sachit1751-art/Audify)
 
-### J-R-A-D
-**Data Collection · Automation · Dashboard Development**
+### McCarthy AI
+**Applied Machine Learning · Full-Stack Development · Self-Hosted Platform**
 
-A job discovery dashboard designed to collect and organize job opportunities through automated data workflows and a searchable interface.
+A self-hosted tabular machine-learning platform for managing datasets, preparing experiments, training and evaluating models, comparing runs, maintaining a model registry, exporting verified model bundles, and managing deployments with bounded inference APIs. Phases 1–7 are complete, with `v0.9.0-beta` as the next release target.
 
-`Python` `FastAPI` `Streamlit` `Telegram Bot API`
+`Python 3.12` `FastAPI` `React 19` `TypeScript` `PostgreSQL` `Redis` `Celery` `Docker Compose`
 
-[View Repository](https://github.com/BootMerc/J-R-A-D)
+[View Repository](https://github.com/BootMerc/McCarthy-AI)
 
 ### Songbook
 **AI Integration · Full-Stack Development**
@@ -105,7 +105,7 @@ I choose tools based on the problem, not because a badge looks good on a profile
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=BootMerc&show_icons=true&hide_border=true&bg_color=00000000&title_color=F87171&icon_color=F87171&text_color=FCA5A5&ring_color=F87171&cache_seconds=86400" alt="GitHub statistics including all-time commits" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=BootMerc&show_icons=true&hide_border=true&bg_color=00000000&title_color=F87171&icon_color=F87171&text_color=FCA5A5&ring_color=F87171&cache_seconds=3600" alt="GitHub statistics including all-time commits" />
 
 <img height="165" src="https://streak-stats.demolab.com/?user=BootMerc&hide_border=true&background=00000000&ring=FF3030&fire=FF4D4D&currStreakNum=FF3030&sideNums=FF3030&currStreakLabel=FF3030&sideLabels=FF6B6B&dates=FF9B9B&stroke=7F1D1D" alt="GitHub contribution streak" />
 
@@ -122,19 +122,19 @@ I choose tools based on the problem, not because a badge looks good on a profile
 <div align="center">
 
 <a href="https://github.com/sachit1751-art/Audify">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=sachit1751-art&repo=Audify&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="Audify repository" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=sachit1751-art&repo=Audify&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=3600&v=2" alt="Audify repository" />
 </a>
-<a href="https://github.com/BootMerc/J-R-A-D">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=BootMerc&repo=J-R-A-D&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="J-R-A-D repository" />
+<a href="https://github.com/BootMerc/McCarthy-AI">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=BootMerc&repo=McCarthy-AI&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=3600&v=3" alt="McCarthy AI repository" />
 </a>
 
 <br/>
 
 <a href="https://github.com/BootMerc/song-pronunciation-app">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=BootMerc&repo=song-pronunciation-app&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="Lyrica (Songbook) repository" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=BootMerc&repo=song-pronunciation-app&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=3600&v=2" alt="Lyrica (Songbook) repository" />
 </a>
 <a href="https://github.com/BootMerc/AI-finger-Oximeter">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=BootMerc&repo=AI-finger-Oximeter&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=21600&v=2" alt="VitalSense repository" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=BootMerc&repo=AI-finger-Oximeter&hide_border=true&bg_color=00000000&title_color=F87171&text_color=FCA5A5&icon_color=F87171&cache_seconds=3600&v=2" alt="VitalSense repository" />
 </a>
 
 
